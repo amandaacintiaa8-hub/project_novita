@@ -1,0 +1,199 @@
+/* PENGATURAN DASAR */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #fff8fb;
+    color: #54233c;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header {
+    padding: 18px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    background: #fff0f6;
+}
+
+/* LOGO */
+.brand {
+    font-size: 21px;
+    font-weight: bold;
+    color: #c94d83;
+    text-decoration: none;
+}
+
+/* NAVIGASI */
+nav {
+    display: flex;
+    gap: 7px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    padding: 10px 13px;
+    border-radius: 25px;
+    text-decoration: none;
+    color: #54233c;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav a.active {
+    background: #e94e8e;
+    color: white;
+}
+
+/* CONTAINER */
+.wrap {
+    max-width: 1000px;
+    margin: auto;
+    padding: 35px 5% 60px;
+}
+
+/* BANNER */
+.banner {
+    text-align: center;
+    padding: 45px 15px;
+    border-radius: 25px;
+    background: linear-gradient(120deg, #ffdfeb, #f3a5c5);
+}
+
+.banner span {
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    color: #9e3866;
+}
+
+.banner h1 {
+    font-size: clamp(38px, 6vw, 55px);
+    color: #c43d77;
+    margin: 12px;
+}
+
+.banner p {
+    margin: 0;
+}
+
+/* CONTACT LAYOUT */
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+/* INFORMASI CONTACT DAN FORM */
+.info,
+form {
+    padding: 28px;
+    border-radius: 20px;
+    background: #ffedf4;
+    border: 1px solid #f6d0df;
+}
+
+/* INFORMASI */
+.info h2 {
+    color: #c43d77;
+}
+
+.info p {
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+/* LABEL */
+label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* INPUT DAN TEXTAREA */
+input,
+textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #efbfd2;
+    border-radius: 12px;
+    background: #fffafd;
+    font: inherit;
+    color: #54233c;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* TOMBOL */
+button {
+    border: 0;
+    border-radius: 25px;
+    background: #e94e8e;
+    color: white;
+    padding: 13px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+/* KETERANGAN FORM */
+form small {
+    font-size: 11px;
+    color: #93677b;
+    line-height: 1.5;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #c94d83;
+    color: white;
+}
+
+/* RESPONSIVE TABLET */
+@media (max-width: 800px) {
+
+    .header {
+        flex-wrap: wrap;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 430px) {
+
+    nav a {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    .info,
+    form {
+        padding: 20px;
+    }
+}

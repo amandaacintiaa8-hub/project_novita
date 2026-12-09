@@ -1,0 +1,208 @@
+/* RESET DAN DASAR */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #fff8fb;
+    color: #54233c;
+    font-family: Arial, sans-serif;
+}
+
+
+/* HEADER */
+.header {
+    padding: 18px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    background: #fff0f6;
+}
+
+.brand {
+    font-size: 21px;
+    font-weight: bold;
+    color: #c94d83;
+    text-decoration: none;
+}
+
+
+/* MENU NAVIGASI */
+nav {
+    display: flex;
+    gap: 7px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    padding: 10px 13px;
+    border-radius: 25px;
+    text-decoration: none;
+    color: #54233c;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav a.active {
+    background: #e94e8e;
+    color: white;
+}
+
+
+/* KONTEN UTAMA */
+.wrap {
+    max-width: 1000px;
+    margin: auto;
+    padding: 35px 5% 60px;
+}
+
+
+/* HERO / BANNER */
+.hero {
+    text-align: center;
+    padding: 60px 15px;
+    border-radius: 25px;
+    background: linear-gradient(120deg, #ffdfeb, #f3a5c5);
+}
+
+.hero span {
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    color: #9e3866;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 58px);
+    color: #c43d77;
+    margin: 14px;
+}
+
+.hero p {
+    font-family: "Brush Script MT", cursive;
+    font-size: 28px;
+    font-style: italic;
+    margin: 0;
+}
+
+
+/* CERITA / TENTANG KAMI */
+.story {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 45px 4%;
+}
+
+.symbol {
+    flex: 0 0 180px;
+    height: 180px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #f9c5d9;
+    color: #d54c86;
+    font-size: 100px;
+}
+
+.story h2 {
+    color: #c43d77;
+}
+
+.story p {
+    line-height: 1.8;
+    color: #795168;
+}
+
+
+/* NILAI / KEUNGGULAN */
+.values {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 17px;
+    margin: 10px 0 35px;
+}
+
+.values article {
+    text-align: center;
+    padding: 25px 18px;
+    border-radius: 18px;
+    background: #ffedf4;
+    border: 1px solid #f6d0df;
+}
+
+.values span {
+    font-size: 35px;
+    color: #e94e8e;
+}
+
+.values h3 {
+    margin: 10px;
+}
+
+.values p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* TOMBOL */
+.button {
+    display: block;
+    width: max-content;
+    margin: auto;
+    background: #e94e8e;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #c94d83;
+    color: white;
+}
+
+
+/* RESPONSIVE TABLET */
+@media (max-width: 800px) {
+
+    .header {
+        flex-wrap: wrap;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .story {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .values {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* RESPONSIVE HP */
+@media (max-width: 430px) {
+
+    nav a {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+}

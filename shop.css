@@ -1,0 +1,211 @@
+/* PENGATURAN DASAR */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #fff8fb;
+    color: #54233c;
+    font-family: Arial, sans-serif;
+}
+
+
+/* HEADER */
+.header {
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.brand {
+    font-size: 21px;
+    font-weight: bold;
+    color: #c94d83;
+}
+
+
+/* NAVIGASI */
+nav {
+    display: flex;
+    gap: 7px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    padding: 10px 13px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav a.active {
+    background: #e94e8e;
+    color: white;
+}
+
+.cart {
+    font-size: 22px;
+    color: #54233c;
+}
+
+
+/* PEMBUNGKUS HALAMAN */
+.wrap {
+    max-width: 1150px;
+    margin: auto;
+    padding: 35px 5% 55px;
+}
+
+
+/* BANNER HALAMAN */
+.page-banner {
+    text-align: center;
+    padding: 45px 15px;
+    border-radius: 25px;
+    background: linear-gradient(120deg, #ffdce9, #f5a9c8);
+}
+
+.page-banner p {
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #a33766;
+}
+
+.page-banner h1 {
+    font-size: clamp(32px, 6vw, 55px);
+    margin: 10px;
+    color: #c43d77;
+}
+
+.page-banner span {
+    font-size: 15px;
+}
+
+
+/* JUDUL BAGIAN */
+.heading {
+    margin: 35px 0 18px;
+}
+
+.heading h2 {
+    margin-bottom: 6px;
+}
+
+.heading p {
+    margin-top: 0;
+    color: #9b627b;
+}
+
+
+/* GRID PRODUK */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.grid article {
+    padding: 12px;
+    background: #fff0f6;
+    border: 1px solid #f6d0df;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px #b84c7a13;
+}
+
+
+/* GAMBAR PRODUK */
+.pic {
+    height: 175px;
+    display: grid;
+    place-items: center;
+    border-radius: 13px;
+    background: radial-gradient(circle, #fff8fb, #f8c5da);
+    font-size: 70px;
+}
+
+
+/* INFORMASI PRODUK */
+.grid h3 {
+    font-size: 15px;
+    margin: 13px 4px 6px;
+}
+
+.grid p {
+    font-weight: bold;
+    margin: 5px 4px 13px;
+}
+
+.grid article > a {
+    display: block;
+    text-align: center;
+    background: #e94e8e;
+    color: white;
+    padding: 10px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* FOOTER */
+footer {
+    padding: 28px;
+    text-align: center;
+    background: #c94d83;
+    color: white;
+    font-weight: bold;
+}
+
+footer span {
+    display: block;
+    font-size: 13px;
+    font-weight: normal;
+    margin-top: 5px;
+}
+
+footer a {
+    color: white;
+    font-size: 13px;
+}
+
+
+/* RESPONSIVE TABLET */
+@media (max-width: 800px) {
+
+    .header {
+        flex-wrap: wrap;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* RESPONSIVE HP */
+@media (max-width: 430px) {
+
+    nav a {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    .grid {
+        gap: 10px;
+    }
+
+    .pic {
+        height: 135px;
+    }
+}
